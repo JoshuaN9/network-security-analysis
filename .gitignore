@@ -1,0 +1,24 @@
+# Operating system / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python artifacts (for future lab scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Sensitive testing artifacts
+*.pcap
+*.pcapng
+*.har
+cookies.txt
